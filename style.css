@@ -826,7 +826,7 @@ footer {
     align-items: center;
     width: 40px;
     height: 40px;
-    border: 1px solid #e0e0e0;
+    border: 1px solid #250505;
     border-radius: 50%;
     transition: background-color 0.3s ease, border-color 0.3s ease;
 }
@@ -853,7 +853,11 @@ footer {
 .footer-logo {
     height: 50px;
     margin-bottom: 20px;
+    filter: brightness(0) saturate(100%); /* makes it black */
 }
+
+
+
 
 .copyright {
     font-size: 12px;
