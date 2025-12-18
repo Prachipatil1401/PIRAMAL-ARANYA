@@ -26,20 +26,17 @@ Piramal Aranya is a luxurious residential project by Piramal Groups, located in 
 
 ## Screenshots
 
-### Hero Section
-![Hero Section](Image/f905cdff951fa7817e4ddc614c1221c44b1ae602.png)
+Here are some screenshots of the Piramal Aranya project:
 
-### Apartments Overview
-![Apartments](Image/9e560041aedcfe854cc83016d4498dbbc36e0abb.png)
-
-### Amenities
-![Amenities](Image/ff243127664f440aecb90d3712c65950b2747df9.png)
-
-### Neighborhood
-![Neighborhood](Image/a3f2616670e9011f70596c34080d8eba34e6b5ff.png)
-
-### Logo
-![Piramal Logo](Image/b92c14b783fd501f7b7d0ec49be8a0e59fc3cce9.png)
+- ![Screenshot 1](Screenshots/Screenshot1.png)
+- ![Screenshot 2](Screenshots/Screenshot2.png)
+- ![Screenshot 3](Screenshots/Screenshot3.png)
+- ![Screenshot 4](Screenshots/Screenshot4.png)
+- ![Screenshot 5](Screenshots/Screenshot5.png)
+- ![Screenshot 6](Screenshots/Screenshot6.png)
+- ![Screenshot 7](Screenshots/Screenshot7.png)
+- ![Screenshot 8](Screenshots/Screenshot8.png)
+- ![Screenshot 9](Screenshots/Screenshot9.png)
 
 ## Installation
 
